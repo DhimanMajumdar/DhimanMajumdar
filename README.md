@@ -1,168 +1,160 @@
+<!-- ================= HEADER ================= -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Dhiman%20Majumdar&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Header Banner" />
-  
-  <h3>Full Stack Developer &nbsp;|&nbsp; Generative & Agentic AI &nbsp;|&nbsp; Problem Solver</h3>
-  <h4>Ex SDE Intern @ Hummingbird Web Solutions &nbsp;|&nbsp; Open to Opportunities</h4>
-  
-  <p>
-    <a href="https://github.com/dhimanmajumdar">
-      <img src="https://komarev.com/ghpvc/?username=dhimanmajumdar&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-    </a>
-    <a href="https://github.com/dhimanmajumdar?tab=followers">
-      <img src="https://img.shields.io/github/followers/dhimanmajumdar?label=Followers&style=for-the-badge&color=203a43" alt="Followers" />
-    </a>
-    <img src="https://img.shields.io/github/stars/dhimanmajumdar?style=for-the-badge&color=2c5364" alt="Stars" />
-  </p>
-  
-  <p>
-    <a href="https://linkedin.com/in/dhiman-majumdar-09a3a423a">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:dhimanmajumdar08233@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://leetcode.com/dhiman_07">
-      <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
-    </a>
-    <a href="https://dhiman-dev.vercel.app/">
-      <img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-    </a>
-  </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f2027,100:2c5364&height=220&section=header&text=Dhiman%20Majumdar&fontSize=52&fontColor=e6edf3&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20%C2%B7%20AI%20Engineer&descAlignY=58&descSize=18" alt="Dhiman Majumdar" />
+
+<a href="https://www.dhimanmajumdar.in">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Software+Developer+%40+MeCommerce;Building+LLM-powered+products+end+to+end;Next.js+%C2%B7+TypeScript+%C2%B7+Supabase+%C2%B7+AI+Agents;Shipping+dev+tools+that+keep+humans+in+the+loop" alt="Typing intro" />
+</a>
+
+<br/>
+
+<a href="https://www.dhimanmajumdar.in"><img src="https://img.shields.io/badge/Portfolio-dhimanmajumdar.in-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF&labelColor=0d1117" /></a>
+<a href="https://linkedin.com/in/dhiman-majumdar-09a3a423a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0d1117" /></a>
+<a href="https://leetcode.com/u/Dhiman_07/"><img src="https://img.shields.io/badge/LeetCode-800%2B_solved-0d1117?style=for-the-badge&logo=leetcode&logoColor=FFA116&labelColor=0d1117" /></a>
+<a href="mailto:dhimanmajumdar08233@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=0d1117" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=dhimanmajumdar&label=profile%20views&color=2c5364&style=flat-square" alt="Profile views" />
+
 </div>
 
----
+<br/>
 
-## About Me
+<!-- ================= NOW ================= -->
+## `$ whoami`
 
-```typescript
+```ts
 const dhiman = {
-    experience:        "Ex SDE Intern @ Hummingbird Web Solutions",
-    education:         "B.Tech in Computer Science Engineering | PSIT Kanpur (2022–2026)",
-    expertise:         ["MERN Stack", "Next.js", "GenAI", "Agentic AI", "LLM Integration"],
-    currentlyLearning: ["System Design", "LLD", "HLD", "Spring Boot"],
-    problemSolving:    "800+ Problems Solved on LeetCode",
-    passion:           ["Building AI-powered products", "Full Stack Development"],
-    hobbies:           ["eFootball", "Watching Football", "Coding Challenges"],
-    funFact:           "When I'm not debugging, I'm strategizing my next match in eFootball!"
-};
+  role:        "Software Developer @ MeCommerce Global Solutions",
+  location:    "Gurugram, India",
+  stack:       ["Next.js", "TypeScript", "Supabase", "Node.js"],
+  focus:       ["LLM-powered products", "AI agents", "Developer tooling"],
+  learning2027: ["Backend depth", "Infra & DevOps", "System Design"],
+  education:   "B.Tech CSE, PSIT Kanpur (2022 to 2026)",
+  offline:     "eFootball, and watching actual football",
+} as const;
 ```
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## Tech Stack
+### Now
+
+- Building full-stack features at **MeCommerce** with Next.js and Supabase
+- Wiring LLM APIs into product workflows that teams use every day
+- Working through a 6-month plan on backend, infra and DevOps
+- Still solving LeetCode most days
+
+</td>
+<td width="50%" valign="top">
+
+### Path so far
+
+| When | Where | Role |
+|:--|:--|:--|
+| Oct 2026 to now | **MeCommerce** | Software Developer |
+| Sep to Oct 2026 | KVGAI Tech | AI Intern |
+| Mar to Jul 2026 | Hummingbird Web Solutions | SDE Intern |
+| 2022 to 2026 | PSIT Kanpur | B.Tech CSE |
+
+</td>
+</tr>
+</table>
+
+<!-- ================= PROJECTS ================= -->
+## Featured builds
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Rift](https://github.com/DhimanMajumdar/rift)
+**AI coding agent for the terminal**
+
+Every edit the model proposes lands in an in-memory overlay first. Nothing touches disk until you approve the diff.
+
+- Sandboxed paths, exclude rules and context caps
+- Token streaming and crash-safe session resume
+- Per-run cost tracking across models via OpenRouter
+
+`TypeScript` `Bun` `Vercel AI SDK` `OpenRouter`
+
+</td>
+<td width="50%" valign="top">
+
+### [SolveX](https://solvex-opal.vercel.app/)
+**Coding practice platform**
+
+A LeetCode-style platform with a VS Code-grade editor and real code execution.
+
+- Monaco Editor with Judge0 execution and test cases
+- Complexity auditor that suggests faster solutions
+- Clerk auth, tag-based problems and playlists
+
+`Next.js` `PostgreSQL` `Prisma` `Clerk` `Judge0`
+
+</td>
+</tr>
+</table>
+
+<!-- ================= STACK ================= -->
+## Stack
 
 <div align="center">
 
-### Frontend
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind,redux,vite" alt="Frontend Tech" />
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,redux,vite&theme=dark" />
 
-### Backend & Databases
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgresql,supabase,fastapi,redis" alt="Backend Tech" />
+**Backend & data**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,bun,prisma,postgres,supabase,mongodb,redis&theme=dark" />
 
-### AI & ML
-<img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/LangGraph-4B0082?style=for-the-badge&logo=graphql&logoColor=white" alt="LangGraph" />
-<img src="https://img.shields.io/badge/RAG-1E90FF?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="RAG" />
-<img src="https://img.shields.io/badge/Agentic_AI-FF8C00?style=for-the-badge&logo=robot&logoColor=white" alt="Agentic AI" />
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
-<img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
+**Infra & tools**<br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,vercel,git,linux,postman,vscode&theme=dark" />
 
-### DevOps & Tools
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,vercel,postman,vscode,linux" alt="DevOps Tools" />
+**AI**<br/>
+<img src="https://img.shields.io/badge/OpenAI-0d1117?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Anthropic-0d1117?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/LangChain-0d1117?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/LangGraph-0d1117?style=flat-square&logo=langgraph&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel_AI_SDK-0d1117?style=flat-square&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/RAG-0d1117?style=flat-square&logo=databricks&logoColor=white" />
+<img src="https://img.shields.io/badge/Claude_Code-0d1117?style=flat-square&logo=claude&logoColor=D97757" />
+<img src="https://img.shields.io/badge/Codex-0d1117?style=flat-square&logo=openai&logoColor=white" />
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## GitHub Statistics
+<!-- ================= STATS ================= -->
+## Activity
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.shion.dev/api?username=dhimanmajumdar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=dhimanmajumdar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<img height="165" src="https://github-readme-stats.shion.dev/api?username=dhimanmajumdar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117" />
+<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=dhimanmajumdar&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&bg_color=0d1117" />
+
+<img src="https://streak-stats.demolab.com?user=dhimanmajumdar&theme=tokyonight&hide_border=true&background=0d1117" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dhimanmajumdar&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117" width="100%" />
+
+<img src="https://leetcard.jacoblin.cool/Dhiman_07?theme=dark&font=JetBrains%20Mono&ext=heatmap" />
+
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## Contribution Graph
-
+<!-- ================= SNAKE ================= -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dhimanmajumdar&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhimanmajumdar/dhimanmajumdar/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dhimanmajumdar/dhimanmajumdar/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/dhimanmajumdar/dhimanmajumdar/output/github-contribution-grid-snake.svg">
+</picture>
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## LeetCode Stats
-
+<!-- ================= FOOTER ================= -->
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/Dhiman_07?theme=dark&font=Karma&ext=heatmap" alt="LeetCode Stats" />
-</div>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Problems_Solved-800+-brightgreen?style=for-the-badge&logo=leetcode" alt="Problems Solved" />
-  <img src="https://img.shields.io/badge/Rank-Improving-orange?style=for-the-badge&logo=leetcode" alt="Rank" />
-</div>
+**Open to interesting problems in full-stack and applied AI.**
+[dhimanmajumdar.in](https://www.dhimanmajumdar.in)
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:0f2027,100:0d1117&height=110&section=footer" />
 
-## Current Focus
-
-```mermaid
-mindmap
-  root((Dhiman's Focus))
-    Full Stack Development
-      Next.js Projects
-      MERN Applications
-      System Design
-    AI & ML
-      Generative AI
-      Agentic AI Systems
-      RAG Implementations
-    Professional Growth
-      Open to SDE Roles
-      Building Products
-    Problem Solving
-      LeetCode Daily
-      DSA Mastery
-```
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## Let's Connect
-
-<div align="center">
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dhiman-majumdar-09a3a423a)
-  [![Email](https://img.shields.io/badge/Email-Get_in_Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dhimanmajumdar08233@gmail.com)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=google-chrome&logoColor=white)](https://dhiman-dev.vercel.app/)
-  
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## Quote of the Day
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-
-## Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhimanmajumdar/dhimanmajumdar/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dhimanmajumdar/dhimanmajumdar/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/dhimanmajumdar/dhimanmajumdar/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
----
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2C5364&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!;Let's+build+something+amazing!;Thanks+for+visiting!" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="Footer Banner" />
 </div>
