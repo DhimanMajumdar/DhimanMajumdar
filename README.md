@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://www.dhimanmajumdar.in">
-  <img src="./assets/hero.svg" width="100%" alt="Dhiman Majumdar — Software Developer, Full-Stack × AI Engineer" />
+  <img src="./hero.svg" width="100%" alt="Dhiman Majumdar — Software Developer, Full-Stack × AI Engineer" />
 </a>
 
 <br/>
@@ -18,7 +18,7 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/terminal.svg" width="88%" alt="Terminal: whoami, stack, shipped projects, learning log, status" />
+  <img src="./terminal.svg" width="88%" alt="Terminal: whoami, stack, shipped projects, learning log, status" />
 </div>
 
 <br/>
@@ -26,7 +26,7 @@
 <h2 align="center"><code>⟢ TRAJECTORY ⟣</code></h2>
 
 <div align="center">
-  <img src="./assets/timeline.svg" width="88%" alt="Career timeline: PSIT Kanpur, Hummingbird, KVGAI Tech, MeCommerce (now)" />
+  <img src="./timeline.svg" width="88%" alt="Career timeline: PSIT Kanpur, Hummingbird, KVGAI Tech, MeCommerce (now)" />
 </div>
 
 <br/>
@@ -34,9 +34,9 @@
 <h2 align="center"><code>⟢ SHIPPED ⟣</code></h2>
 
 <div align="center">
-  <a href="https://github.com/DhimanMajumdar/rift"><img src="./assets/rift.svg" width="44%" alt="Rift — AI coding agent CLI" /></a>
+  <a href="https://github.com/DhimanMajumdar/rift"><img src="./rift.svg" width="44%" alt="Rift — AI coding agent CLI" /></a>
   &nbsp;
-  <a href="https://solvex-opal.vercel.app/"><img src="./assets/solvex.svg" width="44%" alt="SolveX — coding platform" /></a>
+  <a href="https://solvex-opal.vercel.app/"><img src="./solvex.svg" width="44%" alt="SolveX — coding platform" /></a>
 </div>
 
 <br/>
@@ -90,5 +90,5 @@
 </div>
 
 <div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="End of transmission" />
+  <img src="./footer.svg" width="100%" alt="End of transmission" />
 </div>
